@@ -1,0 +1,7 @@
+services:
+  llm-router:
+    build: .
+    ports:
+      - "2509:2509"
+    volumes:
+      - ./llm_router.toml:/app/llm_router.toml:ro
